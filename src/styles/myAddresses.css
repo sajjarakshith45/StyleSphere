@@ -1,0 +1,451 @@
+
+.ss-address-page {
+  min-height: 65vh;
+  color: #25231f;
+}
+
+.ss-address-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-bottom: 34px;
+}
+
+.ss-address-eyebrow {
+  color: #a85c47;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.ss-address-heading h1 {
+  margin: 8px 0;
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 700;
+}
+
+.ss-address-heading p,
+.ss-address-toolbar p {
+  margin: 0;
+  color: #77716a;
+  line-height: 1.6;
+}
+
+.ss-address-back-button,
+.ss-address-add-button,
+.ss-address-save-button,
+.ss-address-cancel-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 18px;
+  border: 1px solid #25231f;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.ss-address-back-button {
+  color: #25231f;
+  background: transparent;
+}
+
+.ss-address-back-button:hover {
+  color: #fff;
+  background: #25231f;
+}
+
+.ss-address-add-button,
+.ss-address-save-button {
+  color: #fff;
+  background: #25231f;
+}
+
+.ss-address-add-button:hover,
+.ss-address-save-button:hover {
+  color: #fff;
+  background: #a85c47;
+  border-color: #a85c47;
+}
+
+.ss-address-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.ss-address-toolbar h2 {
+  margin: 0 0 5px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.ss-address-toolbar p {
+  font-size: 13px;
+}
+
+.ss-address-notice,
+.ss-address-error {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 15px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.ss-address-notice {
+  color: #23733c;
+  background: #eaf6ed;
+  border: 1px solid #cce8d2;
+}
+
+.ss-address-notice button {
+  margin-left: auto;
+  padding: 3px 6px;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+.ss-address-error {
+  color: #b42318;
+  background: #fff0ef;
+  border: 1px solid #f4cfcc;
+}
+
+.ss-address-form-card,
+.ss-address-card,
+.ss-address-empty {
+  padding: 24px;
+  background: #fffdf9;
+  border: 1px solid #e9e4dc;
+  border-radius: 10px;
+}
+
+.ss-address-form-card {
+  margin-bottom: 28px;
+}
+
+.ss-address-form-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.ss-address-form-heading h2 {
+  margin: 7px 0 0;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.ss-address-close {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid #e9e4dc;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+
+.ss-address-close:hover {
+  background: #f4eee7;
+}
+
+.ss-address-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.ss-address-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.ss-address-full {
+  grid-column: 1 / -1;
+}
+
+.ss-address-field > label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #39352f;
+}
+
+.ss-address-field input:not([type="radio"]) {
+  width: 100%;
+  min-height: 45px;
+  padding: 11px 13px;
+  color: #25231f;
+  background: #fff;
+  border: 1px solid #ded8ce;
+  border-radius: 5px;
+  outline: none;
+  font: inherit;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.ss-address-field input:focus {
+  border-color: #a85c47;
+  box-shadow: 0 0 0 3px rgba(168, 92, 71, 0.1);
+}
+
+.ss-address-field input::placeholder {
+  color: #aaa39a;
+}
+
+.ss-address-type-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.ss-address-type-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: 1px solid #ded8ce;
+  border-radius: 5px;
+  color: #554f47;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.ss-address-type-option.active {
+  color: #a85c47;
+  border-color: #a85c47;
+  background: #fcf3ef;
+}
+
+.ss-address-type-option input {
+  accent-color: #a85c47;
+}
+
+.ss-address-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 24px;
+  margin-top: 25px;
+  border-top: 1px solid #eee9e2;
+}
+
+.ss-address-cancel-button {
+  color: #25231f;
+  background: transparent;
+}
+
+.ss-address-cancel-button:hover {
+  background: #f4eee7;
+}
+
+.ss-address-empty {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.ss-address-empty-icon {
+  margin-bottom: 16px;
+  color: #a85c47;
+  font-size: 48px;
+}
+
+.ss-address-empty h2 {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.ss-address-empty p {
+  max-width: 430px;
+  margin: 10px auto 24px;
+  color: #77716a;
+  line-height: 1.7;
+}
+
+.ss-address-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.ss-address-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.ss-address-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #eee9e2;
+}
+
+.ss-address-card-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ss-address-type-icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  color: #a85c47;
+  background: #f8eee8;
+  border-radius: 50%;
+  font-size: 18px;
+}
+
+.ss-address-card-title h3 {
+  margin: 0 0 5px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.ss-address-recipient {
+  color: #77716a;
+  font-size: 13px;
+}
+
+.ss-address-default-badge {
+  padding: 5px 9px;
+  color: #23733c;
+  background: #eaf6ed;
+  border-radius: 30px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.ss-address-details {
+  flex: 1;
+  padding: 18px 0;
+}
+
+.ss-address-details p {
+  margin: 0 0 8px;
+  color: #625c54;
+  font-size: 13px;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+.ss-address-details .ss-address-phone {
+  margin-top: 12px;
+  color: #25231f;
+  font-weight: 600;
+}
+
+.ss-address-card-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  padding-top: 16px;
+  border-top: 1px solid #eee9e2;
+}
+
+.ss-address-action {
+  padding: 5px 0;
+  color: #554f47;
+  background: transparent;
+  border: 0;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ss-address-action:hover {
+  color: #a85c47;
+}
+
+.ss-address-delete {
+  color: #b42318;
+}
+
+.ss-address-delete:hover {
+  color: #d92d20;
+}
+
+@media (max-width: 768px) {
+  .ss-address-list {
+    grid-template-columns: 1fr;
+  }
+
+  .ss-address-form-grid {
+    gap: 16px;
+  }
+
+  .ss-address-heading {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .ss-address-page {
+    padding-top: 28px !important;
+  }
+
+  .ss-address-heading {
+    gap: 15px;
+  }
+
+  .ss-address-back-button {
+    width: 100%;
+  }
+
+  .ss-address-toolbar {
+    align-items: stretch;
+  }
+
+  .ss-address-add-button {
+    width: 100%;
+  }
+
+  .ss-address-form-card,
+  .ss-address-card {
+    padding: 17px;
+  }
+
+  .ss-address-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ss-address-full {
+    grid-column: auto;
+  }
+
+  .ss-address-form-actions > button {
+    flex: 1;
+  }
+
+  .ss-address-card-actions {
+    gap: 8px 14px;
+  }
+}

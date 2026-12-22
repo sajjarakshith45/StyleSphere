@@ -1,0 +1,111 @@
+
+.ss-theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 13px;
+  border: 1px solid #ded8ce;
+  border-radius: 5px;
+  background-color: #fffcf7;
+  color: #302a24;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.ss-theme-toggle:hover {
+  border-color: #a85c47;
+}
+
+.ss-theme-toggle i {
+  font-size: 16px;
+}
+
+/* Global theme variables */
+
+:root,
+:root[data-theme="light"] {
+  color-scheme: light;
+  --ss-background: #f3eee6;
+  --ss-surface: #fffcf7;
+  --ss-text: #302a24;
+  --ss-muted: #817a70;
+  --ss-border: #e6dbcc;
+  --ss-accent: #9a704c;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ss-background: #191919;
+  --ss-surface: #242424;
+  --ss-text: #f4f0e9;
+  --ss-muted: #b9b1a6;
+  --ss-border: #414141;
+  --ss-accent: #d49a84;
+}
+
+/* Apply theme variables to the main application */
+
+body {
+  background-color: var(--ss-background);
+  color: var(--ss-text);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.ss-theme-surface {
+  background-color: var(--ss-surface);
+  color: var(--ss-text);
+  border-color: var(--ss-border);
+}
+
+.ss-theme-muted {
+  color: var(--ss-muted);
+}
+
+.ss-theme-accent {
+  color: var(--ss-accent);
+}
+
+:root[data-theme="dark"] .ss-navbar,
+:root[data-theme="dark"] .ss-filter-sidebar,
+:root[data-theme="dark"] .ss-search-form,
+:root[data-theme="dark"] .ss-cart-drawer,
+:root[data-theme="dark"] .ss-product-card {
+  background-color: var(--ss-surface);
+  color: var(--ss-text);
+  border-color: var(--ss-border);
+}
+
+:root[data-theme="dark"] .ss-logo,
+:root[data-theme="dark"] .ss-nav-links a,
+:root[data-theme="dark"] .ss-nav-icon,
+:root[data-theme="dark"] .ss-profile-link,
+:root[data-theme="dark"] .ss-product-name,
+:root[data-theme="dark"] .ss-product-category,
+:root[data-theme="dark"] .ss-current-price,
+:root[data-theme="dark"] .ss-filter-header h5,
+:root[data-theme="dark"] .ss-filter-section h6,
+:root[data-theme="dark"] .ss-cart-header h5,
+:root[data-theme="dark"] .ss-cart-item-info h6,
+:root[data-theme="dark"] .ss-cart-item-info strong {
+  color: var(--ss-text);
+}
+
+:root[data-theme="dark"] .ss-search-input {
+  color: var(--ss-text);
+}
+
+:root[data-theme="dark"] .ss-search-submit,
+:root[data-theme="dark"] .ss-quick-add,
+:root[data-theme="dark"] .ss-size-button.ss-size-active {
+  background-color: var(--ss-text);
+  color: #191919;
+}
+
+:root[data-theme="dark"] .ss-theme-toggle {
+  background-color: var(--ss-surface);
+  color: var(--ss-text);
+  border-color: var(--ss-border);
+}

@@ -1,0 +1,143 @@
+
+.ss-filter-sidebar {
+  width: 100%;
+  padding: 22px;
+  background-color: #fffdf9;
+  border: 1px solid #e9e4dc;
+  border-radius: 8px;
+}
+
+.ss-filter-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e9e4dc;
+}
+
+.ss-filter-header h5 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 700;
+  color: #25231f;
+}
+
+.ss-clear-filters {
+  background: transparent;
+  border: none;
+  color: #a85c47;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.ss-filter-section {
+  padding: 22px 0;
+  border-bottom: 1px solid #e9e4dc;
+}
+
+.ss-filter-section:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.ss-filter-section h6 {
+  margin-bottom: 15px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #25231f;
+}
+
+.ss-filter-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  color: #625b51;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.ss-filter-option:last-child {
+  margin-bottom: 0;
+}
+
+.ss-filter-option input {
+  accent-color: #a85c47;
+}
+
+.ss-price-range {
+  accent-color: #a85c47;
+}
+
+.ss-price-labels {
+  display: flex;
+  justify-content: space-between;
+  color: #817a70;
+  font-size: 12px;
+}
+
+.ss-price-labels strong {
+  color: #25231f;
+}
+
+.ss-size-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ss-size-button {
+  min-width: 38px;
+  height: 36px;
+  padding: 0 8px;
+  background-color: #ffffff;
+  border: 1px solid #ded8ce;
+  border-radius: 4px;
+  color: #625b51;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.ss-size-button:hover,
+.ss-size-button.ss-size-active {
+  background-color: #25231f;
+  color: #ffffff;
+  border-color: #25231f;
+}
+
+.ss-color-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.ss-color-button {
+  width: 28px;
+  height: 28px;
+  border: 2px solid #ded8ce;
+  border-radius: 50%;
+  cursor: pointer;
+  position: relative;
+}
+
+.ss-color-button[style*="255, 255, 255"] {
+  border-color: #c6c0b6;
+}
+
+.ss-color-button.ss-color-active {
+  outline: 2px solid #a85c47;
+  outline-offset: 3px;
+}
+
+.ss-selected-colors {
+  margin-top: 12px;
+  color: #817a70;
+  font-size: 12px;
+}
+
+@media (max-width: 767px) {
+  .ss-filter-sidebar {
+    padding: 16px;
+  }
+}

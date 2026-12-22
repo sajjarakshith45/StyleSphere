@@ -1,0 +1,1029 @@
+/* =========================================
+   STYLES PHERE - AI RECOMMENDATIONS
+========================================= */
+
+.style-recommendations {
+    background: #fffdf9;
+    color: #25231f;
+    min-height: 100vh;
+    padding-bottom: 70px;
+}
+
+/* Hero */
+
+.recommendation-hero {
+    position: relative;
+    overflow: hidden;
+    background: #f3e9e2;
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.recommendation-label,
+.recommendation-heading span,
+.recommendation-results-heading span {
+    color: #a85c47;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.recommendation-hero h1 {
+    font-size: clamp(34px, 5vw, 55px);
+    font-weight: 700;
+    margin: 18px 0;
+    letter-spacing: -1.5px;
+}
+
+.recommendation-hero p {
+    max-width: 550px;
+    margin: auto;
+    color: #71675f;
+    line-height: 1.8;
+}
+
+.recommendation-hero-icon {
+    margin-top: 25px;
+    font-size: 30px;
+    color: #a85c47;
+}
+
+/* Form section */
+
+.recommendation-form-section {
+    max-width: 850px;
+    margin: 65px auto;
+    padding: 0 22px;
+}
+
+.recommendation-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.recommendation-heading h2 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-top: 12px;
+}
+
+.recommendation-heading p {
+    color: #81766f;
+}
+
+.recommendation-form {
+    background: #fff;
+    border: 1px solid #eee4dc;
+    border-radius: 14px;
+    padding: 35px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    box-shadow: 0 8px 30px rgba(60, 40, 20, 0.04);
+}
+
+.recommendation-field {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.recommendation-field label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.recommendation-field select {
+    width: 100%;
+    padding: 14px;
+    background: #fffdf9;
+    border: 1px solid #e5d9d0;
+    border-radius: 7px;
+    color: #25231f;
+    outline: none;
+    font-size: 14px;
+}
+
+.recommendation-field select:focus {
+    border-color: #a85c47;
+    box-shadow: 0 0 0 2px rgba(168, 92, 71, 0.1);
+}
+
+.recommendation-submit {
+    grid-column: 1 / -1;
+    padding: 16px;
+    margin-top: 5px;
+    border: 1px solid #a85c47;
+    border-radius: 7px;
+    background: #a85c47 !important;
+    color: #fff !important;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.recommendation-submit:hover {
+    background: #874532 !important;
+    border-color: #874532 !important;
+    transform: translateY(-2px);
+}
+
+/* Results */
+
+.recommendation-results {
+    max-width: 1250px;
+    margin: 70px auto 0;
+    padding: 0 22px;
+}
+
+.recommendation-results-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 30px;
+}
+
+.recommendation-results-heading h2 {
+    margin: 10px 0;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.recommendation-results-heading p {
+    color: #81766f;
+    font-size: 14px;
+}
+
+.recommendation-edit {
+    padding: 11px 20px;
+    background: transparent;
+    border: 1px solid #a85c47;
+    border-radius: 6px;
+    color: #a85c47;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.recommendation-edit:hover {
+    background: #a85c47;
+    color: #fff;
+}
+
+/* Empty state */
+
+.recommendation-empty {
+    text-align: center;
+    padding: 65px 20px;
+    background: #f8f2ed;
+    border-radius: 12px;
+}
+
+.recommendation-empty i {
+    font-size: 40px;
+    color: #a85c47;
+}
+
+.recommendation-empty h3 {
+    margin-top: 20px;
+    font-weight: 700;
+}
+
+.recommendation-empty p {
+    color: #81766f;
+}
+
+.recommendation-empty a {
+    display: inline-block;
+    margin-top: 12px;
+    color: #a85c47;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* =========================================
+   AI OUTFIT CARDS
+========================================= */
+
+.ai-outfit-card {
+    width: 100%;
+    background: #fffdf9;
+    border: 1px solid #e8ddd4;
+    padding: 24px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.ai-outfit-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.ai-outfit-heading h3 {
+    font-size: 23px;
+    margin: 8px 0;
+}
+
+.ai-outfit-heading p {
+    color: #81766f;
+    margin-bottom: 0;
+}
+
+.ai-outfit-total {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.ai-outfit-total strong {
+    color: #a85c47;
+    font-size: 20px;
+}
+
+/* Three compact product columns */
+
+.ai-outfit-items {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    align-items: start;
+    margin-top: 20px;
+}
+
+/* Individual product wrapper */
+
+.ai-outfit-product {
+    width: 100%;
+    max-width: 250px;
+    min-width: 0;
+    margin: 0 auto;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.ai-outfit-product-label {
+    color: #a85c47;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+/* Override shared ProductCard sizing */
+
+.ai-outfit-product .product-card {
+    width: 100% !important;
+    max-width: 250px !important;
+    min-width: 0 !important;
+    height: auto !important;
+    margin: 0 auto !important;
+    overflow: hidden !important;
+    box-sizing: border-box;
+}
+
+/* Keep images compact */
+
+.ai-outfit-product img {
+    display: block !important;
+    width: 100% !important;
+    height: 190px !important;
+    max-height: 190px !important;
+    object-fit: cover !important;
+}
+
+/* Product information */
+
+.ai-outfit-product .product-info,
+.ai-outfit-product .product-details {
+    padding: 10px !important;
+}
+
+.ai-outfit-product h3,
+.ai-outfit-product h4 {
+    font-size: 14px !important;
+    line-height: 1.4 !important;
+    margin: 5px 0 !important;
+}
+
+.ai-outfit-product p {
+    font-size: 13px !important;
+    margin-bottom: 5px;
+}
+
+/* Complete outfit button */
+
+.ai-add-outfit {
+    display: block !important;
+    width: 100% !important;
+    margin-top: 22px !important;
+    padding: 13px 20px !important;
+    background: #a85c47 !important;
+    color: #fff !important;
+    border: 1px solid #a85c47 !important;
+    border-radius: 4px !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.ai-add-outfit:hover {
+    background: #874532 !important;
+    border-color: #874532 !important;
+    color: #fff !important;
+}
+
+.ai-add-outfit:focus-visible {
+    outline: 2px solid #a85c47;
+    outline-offset: 3px;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+    .recommendation-form {
+        grid-template-columns: 1fr;
+        padding: 22px;
+    }
+
+    .recommendation-results-heading h2 {
+        font-size: 25px;
+    }
+
+    .ai-outfit-items {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .ai-outfit-product img {
+        height: 170px !important;
+        max-height: 170px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .recommendation-hero {
+        padding: 60px 18px;
+    }
+
+    .recommendation-results-heading {
+        align-items: flex-start;
+    }
+
+    .ai-outfit-card {
+        padding: 14px;
+    }
+
+    .ai-outfit-items {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .ai-outfit-product img {
+        height: 135px !important;
+        max-height: 135px !important;
+    }
+
+    .ai-add-outfit {
+        font-size: 13px !important;
+        padding: 11px !important;
+    }
+
+    /* =========================================
+   FIX: COMPACT AI RECOMMENDATION PRODUCT CARDS
+========================================= */
+
+    .ai-outfit-items {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 22px;
+        align-items: start;
+    }
+
+    .ai-outfit-product {
+        width: 100%;
+        max-width: 280px;
+        min-width: 0;
+        margin: 0 auto;
+        overflow: hidden;
+    }
+
+    /* Remove unwanted card height and empty spacing */
+    .ai-outfit-product .product-card {
+        width: 100% !important;
+        max-width: 280px !important;
+        height: auto !important;
+        min-height: 0 !important;
+        margin: 0 auto !important;
+        padding: 0 !important;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* Product image */
+    .ai-outfit-product .product-card img,
+    .ai-outfit-product img {
+        width: 100% !important;
+        height: 250px !important;
+        min-height: 0 !important;
+        max-height: 250px !important;
+        object-fit: cover !important;
+        display: block;
+    }
+
+    /* Remove fixed-height image wrappers */
+    .ai-outfit-product .product-image,
+    .ai-outfit-product .product-image-container {
+        height: 250px !important;
+        min-height: 0 !important;
+        max-height: 250px !important;
+        overflow: hidden;
+    }
+
+    /* Compact product details */
+    .ai-outfit-product .product-info,
+    .ai-outfit-product .product-details {
+        height: auto !important;
+        min-height: 0 !important;
+        padding: 12px !important;
+        margin: 0 !important;
+    }
+
+    /* Remove unwanted spacing */
+    .ai-outfit-product .product-info>*,
+    .ai-outfit-product .product-details>* {
+        margin-bottom: 6px;
+    }
+
+    .ai-outfit-product .product-info h3,
+    .ai-outfit-product .product-info h4,
+    .ai-outfit-product .product-details h3,
+    .ai-outfit-product .product-details h4 {
+        font-size: 14px !important;
+        line-height: 1.4;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .ai-outfit-items {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+        }
+
+        .ai-outfit-product .product-card img,
+        .ai-outfit-product img {
+            height: 190px !important;
+            max-height: 190px !important;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .ai-outfit-items {
+            gap: 10px;
+        }
+
+        .ai-outfit-product .product-card img,
+        .ai-outfit-product img {
+            height: 155px !important;
+            max-height: 155px !important;
+        }
+    }
+
+    /* =========================================
+   STYLESHPERE - AI OUTFIT CARD LAYOUT FIX
+========================================= */
+
+    /* Outfit container */
+    .ai-outfit-card {
+        padding: 24px;
+        margin-bottom: 28px;
+        background: #fffdf9;
+        border: 1px solid #e8ddd4;
+        border-radius: 8px;
+    }
+
+    /* Reduce space between product cards */
+    .ai-outfit-items {
+        display: grid !important;
+        grid-template-columns: repeat(3, minmax(0, 280px)) !important;
+        justify-content: center !important;
+        align-items: start;
+        gap: 16px !important;
+        width: 100%;
+        margin: 20px auto;
+    }
+
+    /* Individual product */
+    .ai-outfit-product {
+        width: 100% !important;
+        max-width: 280px !important;
+        min-width: 0;
+        margin: 0 !important;
+        overflow: hidden;
+    }
+
+    /* Product card */
+    .ai-outfit-product .product-card {
+        width: 100% !important;
+        max-width: 280px !important;
+        height: auto !important;
+        min-height: 0 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+    }
+
+    /* Image wrapper - remove excessive height */
+    .ai-outfit-product .product-image,
+    .ai-outfit-product .product-image-container {
+        height: 250px !important;
+        min-height: 250px !important;
+        max-height: 250px !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        overflow: hidden;
+    }
+
+    /* Product image */
+    .ai-outfit-product .product-card img,
+    .ai-outfit-product img {
+        width: 100% !important;
+        height: 250px !important;
+        min-height: 250px !important;
+        max-height: 250px !important;
+        object-fit: cover !important;
+        display: block;
+    }
+
+    /* Product information */
+    .ai-outfit-product .product-info,
+    .ai-outfit-product .product-details {
+        height: auto !important;
+        min-height: 0 !important;
+        padding: 12px !important;
+        margin: 0 !important;
+    }
+
+    /* Category label */
+    .ai-outfit-product-label {
+        color: #a85c47;
+        font-size: 11px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 8px;
+    }
+
+    /* Tablet */
+    @media (max-width: 900px) {
+        .ai-outfit-items {
+            grid-template-columns: repeat(2, minmax(0, 280px)) !important;
+            gap: 14px !important;
+        }
+    }
+
+    /* Mobile */
+    @media (max-width: 600px) {
+        .ai-outfit-card {
+            padding: 14px;
+        }
+
+        .ai-outfit-items {
+            grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+            gap: 10px !important;
+        }
+
+        .ai-outfit-product .product-image,
+        .ai-outfit-product .product-image-container,
+        .ai-outfit-product .product-card img,
+        .ai-outfit-product img {
+            height: 160px !important;
+            min-height: 160px !important;
+            max-height: 160px !important;
+        }
+
+        /* ============================================
+   STYLESPHERE — PREMIUM MOTION EXPERIENCE
+============================================ */
+
+        .style-recommendations {
+            --motion-accent: #a85c47;
+            --motion-dark: #25231f;
+            --motion-cream: #fffdf9;
+            overflow: hidden;
+        }
+
+        /* HERO ENTRANCE */
+        .style-recommendations .recommendation-hero {
+            position: relative;
+            isolation: isolate;
+            animation: ssHeroEnter 1.1s cubic-bezier(.2, .8, .2, 1) both;
+        }
+
+        .style-recommendations .recommendation-hero::before {
+            content: "";
+            position: absolute;
+            z-index: -1;
+            width: 360px;
+            height: 360px;
+            top: -100px;
+            right: -100px;
+            border-radius: 50%;
+            background: radial-gradient(circle,
+                    rgba(168, 92, 71, .16),
+                    transparent 70%);
+            animation: ssGlowFloat 8s ease-in-out infinite alternate;
+            pointer-events: none;
+        }
+
+        .style-recommendations .recommendation-label {
+            display: inline-block;
+            animation: ssFadeUp .8s .15s both;
+        }
+
+        .style-recommendations .recommendation-hero h1 {
+            animation: ssTitleReveal 1s .25s both;
+        }
+
+        .style-recommendations .recommendation-hero p {
+            animation: ssFadeUp .9s .45s both;
+        }
+
+        /* FORM SECTION */
+        .style-recommendations .recommendation-form-section {
+            animation: ssFadeUp .9s .3s both;
+        }
+
+        .style-recommendations .recommendation-heading {
+            animation: ssFadeUp .8s .4s both;
+        }
+
+        .style-recommendations .recommendation-field {
+            animation: ssFieldReveal .7s both;
+        }
+
+        .style-recommendations .recommendation-field:nth-child(1) {
+            animation-delay: .10s;
+        }
+
+        .style-recommendations .recommendation-field:nth-child(2) {
+            animation-delay: .18s;
+        }
+
+        .style-recommendations .recommendation-field:nth-child(3) {
+            animation-delay: .26s;
+        }
+
+        .style-recommendations .recommendation-field:nth-child(4) {
+            animation-delay: .34s;
+        }
+
+        .style-recommendations .recommendation-field select {
+            transition:
+                border-color .3s ease,
+                box-shadow .3s ease,
+                transform .3s ease,
+                background-color .3s ease;
+        }
+
+        .style-recommendations .recommendation-field select:focus {
+            transform: translateY(-2px);
+            border-color: var(--motion-accent);
+            box-shadow: 0 0 0 4px rgba(168, 92, 71, .12);
+            outline: none;
+        }
+
+        /* GENERATE BUTTON */
+        .style-recommendations .recommendation-submit {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            transition:
+                transform .35s cubic-bezier(.2, .8, .2, 1),
+                box-shadow .35s ease,
+                background-color .3s ease;
+        }
+
+        .style-recommendations .recommendation-submit::before {
+            content: "";
+            position: absolute;
+            z-index: -1;
+            top: 0;
+            left: -120%;
+            width: 70%;
+            height: 100%;
+            transform: skewX(-25deg);
+            background: linear-gradient(90deg,
+                    transparent,
+                    rgba(255, 255, 255, .3),
+                    transparent);
+            transition: left .7s ease;
+        }
+
+        .style-recommendations .recommendation-submit:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 14px 30px rgba(37, 35, 31, .2);
+        }
+
+        .style-recommendations .recommendation-submit:hover::before {
+            left: 150%;
+        }
+
+        .style-recommendations .recommendation-submit:active {
+            transform: scale(.97);
+        }
+
+        /* RESULTS ENTRANCE */
+        .style-recommendations .recommendation-results {
+            animation: ssResultsReveal .9s cubic-bezier(.2, .8, .2, 1) both;
+        }
+
+        .style-recommendations .recommendation-results-heading {
+            animation: ssFadeUp .8s .1s both;
+        }
+
+        /* OUTFIT CARDS */
+        .style-recommendations .ai-outfit-card {
+            position: relative;
+            overflow: hidden;
+            animation: ssOutfitReveal .85s cubic-bezier(.2, .8, .2, 1) both;
+            transition:
+                transform .4s ease,
+                box-shadow .4s ease,
+                border-color .4s ease;
+            will-change: transform;
+        }
+
+        .style-recommendations .ai-outfit-card:nth-child(2) {
+            animation-delay: .15s;
+        }
+
+        .style-recommendations .ai-outfit-card:nth-child(3) {
+            animation-delay: .3s;
+        }
+
+        .style-recommendations .ai-outfit-card:nth-child(4) {
+            animation-delay: .45s;
+        }
+
+        .style-recommendations .ai-outfit-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 22px 55px rgba(37, 35, 31, .12);
+        }
+
+        /* LOOK NUMBER AND TOTAL */
+        .style-recommendations .ai-outfit-heading {
+            animation: ssFadeUp .7s .2s both;
+        }
+
+        .style-recommendations .ai-outfit-total strong {
+            display: inline-block;
+            transition: color .3s ease, transform .3s ease;
+        }
+
+        .style-recommendations .ai-outfit-card:hover .ai-outfit-total strong {
+            color: var(--motion-accent);
+            transform: scale(1.06);
+        }
+
+        /* PRODUCT CARD MOTION */
+        .style-recommendations .ai-outfit-product {
+            animation: ssProductReveal .75s cubic-bezier(.2, .8, .2, 1) both;
+        }
+
+        .style-recommendations .ai-outfit-product:nth-child(1) {
+            animation-delay: .12s;
+        }
+
+        .style-recommendations .ai-outfit-product:nth-child(2) {
+            animation-delay: .24s;
+        }
+
+        .style-recommendations .ai-outfit-product:nth-child(3) {
+            animation-delay: .36s;
+        }
+
+        .style-recommendations .ai-outfit-product .ss-product-card {
+            transition:
+                transform .4s cubic-bezier(.2, .8, .2, 1),
+                box-shadow .4s ease,
+                border-color .3s ease;
+        }
+
+        .style-recommendations .ai-outfit-product .ss-product-card:hover {
+            transform: translateY(-7px) scale(1.015);
+            box-shadow: 0 18px 38px rgba(37, 35, 31, .13);
+        }
+
+        .style-recommendations .ai-outfit-product img.ss-product-image {
+            transition:
+                transform .8s cubic-bezier(.2, .8, .2, 1),
+                filter .5s ease;
+        }
+
+        .style-recommendations .ai-outfit-product .ss-product-card:hover img.ss-product-image {
+            transform: scale(1.09);
+            filter: saturate(1.08);
+        }
+
+        /* PRODUCT CATEGORY LABEL */
+        .style-recommendations .ai-outfit-product-label {
+            transition: color .3s ease, letter-spacing .3s ease;
+        }
+
+        .style-recommendations .ai-outfit-product:hover .ai-outfit-product-label {
+            color: var(--motion-accent);
+            letter-spacing: 1.5px;
+        }
+
+        /* ADD COMPLETE OUTFIT BUTTON */
+        .style-recommendations .ai-add-outfit {
+            position: relative;
+            overflow: hidden;
+            transition:
+                transform .3s ease,
+                box-shadow .3s ease,
+                background-color .3s ease;
+        }
+
+        .style-recommendations .ai-add-outfit:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 24px rgba(37, 35, 31, .16);
+        }
+
+        .style-recommendations .ai-add-outfit:active {
+            transform: scale(.98);
+        }
+
+        /* EMPTY STATE */
+        .style-recommendations .recommendation-empty {
+            animation: ssFadeUp .8s both;
+        }
+
+        /* KEYFRAMES */
+        @keyframes ssHeroEnter {
+            from {
+                opacity: 0;
+                transform: translateY(35px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes ssTitleReveal {
+            from {
+                opacity: 0;
+                transform: translateY(28px);
+                filter: blur(8px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+                filter: blur(0);
+            }
+        }
+
+        @keyframes ssFadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(22px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes ssFieldReveal {
+            from {
+                opacity: 0;
+                transform: translateY(18px) scale(.98);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        @keyframes ssResultsReveal {
+            from {
+                opacity: 0;
+                transform: translateY(35px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes ssOutfitReveal {
+            from {
+                opacity: 0;
+                transform: translateY(35px) scale(.97);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        @keyframes ssProductReveal {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes ssGlowFloat {
+            from {
+                transform: translate(0, 0) scale(1);
+            }
+
+            to {
+                transform: translate(-35px, 35px) scale(1.2);
+            }
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 1100px) {
+            .style-recommendations .ai-outfit-card {
+                padding: 16px;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .style-recommendations .recommendation-outfit-grid {
+                grid-template-columns: 1fr !important;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .style-recommendations .recommendation-hero h1 {
+                font-size: clamp(30px, 9vw, 44px);
+                line-height: 1.1;
+            }
+
+            .style-recommendations .recommendation-form {
+                grid-template-columns: 1fr !important;
+            }
+
+            .style-recommendations .ai-outfit-heading {
+                gap: 8px;
+            }
+
+            .style-recommendations .ai-outfit-card {
+                padding: 12px;
+            }
+
+            .style-recommendations .ai-add-outfit {
+                min-height: 46px;
+                width: 100%;
+            }
+
+            .style-recommendations .recommendation-hero::before {
+                width: 220px;
+                height: 220px;
+            }
+        }
+
+        /* ACCESSIBILITY: respect reduced motion preference */
+        @media (prefers-reduced-motion: reduce) {
+
+            .style-recommendations *,
+            .style-recommendations *::before,
+            .style-recommendations *::after {
+                animation-duration: .01ms !important;
+                animation-iteration-count: 1 !important;
+                scroll-behavior: auto !important;
+                transition-duration: .01ms !important;
+            }
+        }
+
+    }
+
+
+}

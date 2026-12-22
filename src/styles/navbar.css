@@ -1,0 +1,414 @@
+
+/* ========================================
+   STYLESHPERE NAVBAR
+======================================== */
+
+.ss-navbar {
+    width: 100%;
+    background-color: #f3eee6;
+    border-bottom: 1px solid #e6dbcc;
+    position: sticky;
+    top: 0;
+    z-index: 1001;
+}
+
+.ss-nav-container {
+    max-width: 1440px;
+    min-height: 76px;
+    margin: auto;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.ss-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #302a24;
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.ss-logo-icon {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #302a24;
+    color: #fff;
+    border-radius: 50%;
+    font-family: Georgia, serif;
+}
+
+.ss-nav-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex: 1;
+    gap: 25px;
+}
+
+.ss-nav-links,
+.ss-nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.ss-nav-links {
+    margin-left: auto;
+}
+
+.ss-nav-links a {
+    color: #55514b;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.ss-nav-links a:hover,
+.ss-nav-links a.active {
+    color: #9a704c;
+}
+
+.ss-nav-actions {
+    gap: 18px;
+}
+
+.ss-nav-icon {
+    position: relative;
+    color: #302a24;
+    font-size: 20px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.ss-nav-icon:hover {
+    color: #9a704c;
+}
+
+.ss-nav-badge {
+    position: absolute;
+    top: -9px;
+    right: -10px;
+    min-width: 17px;
+    height: 17px;
+    padding: 0 4px;
+    border-radius: 50px;
+    background-color: #9a704c;
+    color: #fff;
+    font-size: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ss-cart-button:focus-visible {
+    outline: 2px solid #a85c47;
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+.ss-profile-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #302a24;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.ss-profile-link:hover {
+    color: #9a704c;
+}
+
+.ss-menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #302a24;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* ========================================
+   PROFILE DROPDOWN
+======================================== */
+
+.ss-account-dropdown {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    z-index: 1002;
+}
+
+.ss-profile-trigger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 10px 12px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    background: transparent;
+    color: #302a24;
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.ss-profile-trigger:hover,
+.ss-profile-trigger[aria-expanded="true"] {
+    background: #f3eee8;
+}
+
+.ss-profile-trigger:focus-visible {
+    outline: 2px solid #a85c47;
+    outline-offset: 3px;
+}
+
+/* Dropdown panel */
+.ss-profile-dropdown {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    width: 285px;
+    max-height: min(75vh, 520px);
+    overflow-y: auto;
+    padding: 8px;
+    background: #fffdf9;
+    color: #302a24;
+    border: 1px solid #e9e4dc;
+    border-radius: 12px;
+    box-shadow: 0 14px 40px rgb(0 0 0 / 16%);
+    z-index: 1004;
+}
+
+/* User information */
+.ss-profile-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 18px 12px;
+    margin-bottom: 8px;
+    text-align: center;
+    border-bottom: 1px solid #e9e4dc;
+    overflow-wrap: anywhere;
+}
+
+.ss-profile-avatar {
+    font-size: 42px;
+    line-height: 1;
+    margin-bottom: 5px;
+    color: #9a704c;
+}
+
+.ss-profile-info strong {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.ss-profile-info span {
+    font-size: 12px;
+    color: #77716a;
+    overflow-wrap: anywhere;
+}
+
+/* Dropdown menu items */
+.ss-profile-dropdown a,
+.ss-profile-dropdown .ss-profile-logout {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    width: 100%;
+    padding: 12px 13px;
+    border: none;
+    border-radius: 7px;
+    background: transparent;
+    color: #38342f;
+    font: inherit;
+    font-size: 14px;
+    text-align: left;
+    text-decoration: none;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.ss-profile-dropdown a i,
+.ss-profile-dropdown .ss-profile-logout i {
+    width: 19px;
+    font-size: 17px;
+    text-align: center;
+}
+
+.ss-profile-dropdown a:hover {
+    background: #f3eee8;
+    color: #9a704c;
+}
+
+.ss-profile-divider {
+    height: 1px;
+    margin: 7px 4px;
+    background: #e9e4dc;
+}
+
+.ss-profile-dropdown .ss-profile-logout {
+    color: #dc3545;
+}
+
+.ss-profile-dropdown .ss-profile-logout:hover {
+    background: #fff0f0;
+}
+
+.ss-profile-dropdown a:focus-visible,
+.ss-profile-dropdown button:focus-visible {
+    outline: 2px solid #a85c47;
+    outline-offset: 2px;
+}
+
+/* Transparent backdrop for closing the dropdown */
+.ss-profile-backdrop {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: default;
+    z-index: 1003;
+}
+
+/* ========================================
+   ACCOUNT ACTIONS
+======================================== */
+
+.ss-account-actions {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.ss-register-link,
+.ss-logout-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 12px;
+    border: 1px solid #a85c47;
+    border-radius: 5px;
+    background: transparent;
+    color: #9a704c;
+    font: inherit;
+    font-size: 13px;
+    text-decoration: none;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.ss-register-link:hover,
+.ss-logout-button:hover {
+    background: #a85c47;
+    color: #fff;
+}
+
+/* ========================================
+   TABLET AND MOBILE NAVBAR
+======================================== */
+
+@media (max-width: 900px) {
+    .ss-nav-container {
+        min-height: 68px;
+        padding: 0 20px;
+        flex-wrap: wrap;
+    }
+
+    .ss-menu-toggle {
+        display: block;
+    }
+
+    .ss-nav-content {
+        display: none;
+        width: 100%;
+        flex: 0 0 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+        padding: 0 0 20px;
+    }
+
+    .ss-nav-content.ss-nav-open {
+        display: flex;
+    }
+
+    .ss-nav-links {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+        margin-left: 0;
+    }
+
+    .ss-nav-actions {
+        justify-content: flex-start;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .ss-account-actions {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+    }
+
+    .ss-profile-dropdown {
+        left: 0;
+        right: auto;
+        width: min(285px, 85vw);
+    }
+}
+
+/* ========================================
+   SMALL MOBILE SCREENS
+======================================== */
+
+@media (max-width: 480px) {
+    .ss-logo {
+        font-size: 19px;
+    }
+
+    .ss-nav-container {
+        padding: 0 15px;
+    }
+
+    .ss-nav-actions {
+        gap: 16px;
+    }
+
+    .ss-account-actions {
+        gap: 10px;
+    }
+
+    .ss-register-link,
+    .ss-logout-button {
+        padding: 8px 10px;
+    }
+
+    .ss-profile-dropdown {
+        width: min(285px, 88vw);
+    }
+}

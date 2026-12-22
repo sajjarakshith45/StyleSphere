@@ -1,0 +1,281 @@
+
+/* My Orders page */
+
+.ss-orders-page {
+  min-height: 65vh;
+  color: #25231f;
+}
+
+.ss-orders-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+}
+
+.ss-orders-eyebrow {
+  color: #a85c47;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.ss-orders-heading h1 {
+  margin: 8px 0;
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 700;
+}
+
+.ss-orders-heading p {
+  margin: 0;
+  color: #77716a;
+}
+
+.ss-orders-shop-button,
+.ss-orders-primary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 18px;
+  border: 1px solid #25231f;
+  border-radius: 5px;
+  color: #25231f;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.ss-orders-shop-button:hover {
+  background: #25231f;
+  color: #fff;
+}
+
+.ss-orders-summary {
+  display: flex;
+  align-items: center;
+  padding: 16px 20px;
+  margin-bottom: 22px;
+  border: 1px solid #e9e4dc;
+  border-radius: 8px;
+  background: #fffdf9;
+}
+
+.ss-orders-summary > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 600;
+}
+
+.ss-orders-summary i {
+  color: #a85c47;
+  font-size: 22px;
+}
+
+.ss-orders-empty {
+  padding: 65px 20px;
+  text-align: center;
+  border: 1px solid #e9e4dc;
+  border-radius: 10px;
+  background: #fffdf9;
+}
+
+.ss-orders-empty-icon {
+  margin-bottom: 18px;
+  color: #a85c47;
+  font-size: 48px;
+}
+
+.ss-orders-empty h2 {
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.ss-orders-empty p {
+  max-width: 450px;
+  margin: 10px auto 24px;
+  color: #77716a;
+}
+
+.ss-orders-primary-button {
+  border-color: #25231f;
+  background: #25231f;
+  color: #fff;
+}
+
+.ss-orders-primary-button:hover {
+  background: #a85c47;
+  border-color: #a85c47;
+  color: #fff;
+}
+
+.ss-orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.ss-order-card {
+  overflow: hidden;
+  border: 1px solid #e9e4dc;
+  border-radius: 10px;
+  background: #fffdf9;
+}
+
+.ss-order-card-header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 22px;
+  padding: 20px;
+  background: #f8f5f0;
+  border-bottom: 1px solid #e9e4dc;
+}
+
+.ss-order-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ss-order-label {
+  color: #77716a;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.ss-order-meta strong {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.ss-order-total {
+  margin-left: auto;
+}
+
+.ss-order-status {
+  padding: 6px 11px;
+  border-radius: 30px;
+  background: #eee9e2;
+  color: #554a3f;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.ss-status-delivered {
+  background: #e3f3e7;
+  color: #23733c;
+}
+
+.ss-status-cancelled,
+.ss-status-failed {
+  background: #fde8e7;
+  color: #b42318;
+}
+
+.ss-status-shipped,
+.ss-status-processing {
+  background: #e5efff;
+  color: #2456a6;
+}
+
+.ss-order-products {
+  padding: 8px 20px;
+}
+
+.ss-order-product {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 18px 0;
+  border-bottom: 1px solid #eee9e2;
+}
+
+.ss-order-product:last-child {
+  border-bottom: none;
+}
+
+.ss-order-product img {
+  width: 82px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 5px;
+  background: #f3eee8;
+}
+
+.ss-order-product-info h3 {
+  margin: 0 0 8px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.ss-order-product-info p {
+  margin: 3px 0;
+  color: #77716a;
+  font-size: 12px;
+}
+
+.ss-order-product-info strong {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+.ss-order-no-items {
+  margin: 12px 0;
+  color: #77716a;
+}
+
+.ss-order-card-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px 20px;
+  border-top: 1px solid #e9e4dc;
+  color: #77716a;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .ss-orders-heading {
+    align-items: flex-start;
+  }
+
+  .ss-orders-shop-button {
+    width: 100%;
+  }
+
+  .ss-order-card-header {
+    gap: 16px;
+    padding: 16px;
+  }
+
+  .ss-order-total {
+    margin-left: 0;
+  }
+
+  .ss-order-status {
+    margin-left: auto;
+  }
+
+  .ss-order-products {
+    padding: 8px 14px;
+  }
+
+  .ss-order-product {
+    gap: 12px;
+  }
+
+  .ss-order-product img {
+    width: 70px;
+    height: 88px;
+  }
+
+  .ss-order-card-footer {
+    padding: 14px;
+  }
+}
